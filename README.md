@@ -39,19 +39,3 @@ Aplikasi yang hebat terasa *hidup* saat disentuh.
 
 ### 4. Zero-Clutter Layout (Tata Letak Bebas Pustaka Sulit)
 Alih-alih menggunakan daftar tersembunyi (*Hamburger Menus*) yang memusingkan staf eksekutif, antarmuka KamiTrust dibangun persis di depan mata pengguna. Pencarian Prospek bisa diakses dari *Search Bar* global, Status Prospek dilabeli *Badge* tebal berkonsep layaknya rambu lalu lintas (*Hijau untuk Berkualitas, Merah untuk Gagal*).
-
----
-
-## 🛠️ Panduan Memulai Cepat (Quick Start)
-
-Karena dirancang dengan metode infrastruktur *Container-First*, sistem dapat dieksekusi tanpa konfigurasi silang yang rumit. Anda hanya membutuhkan **Docker**.
-
-1. Klon repositori ini di perangkat produksi Anda.
-2. Buka antarmuka Terminal (Command Line).
-3. Eksekusi ekosistem penuh melalui:
-   ```bash
-   docker-compose up --build -d
-   ```
-4. Anda dapat langsung mengunjungi aplikasi lewat IP lokal utama `http://localhost:80`.
-
-*Direkayasa untuk Performa, Dirancang untuk Kemudahan.*
